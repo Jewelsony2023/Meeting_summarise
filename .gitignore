@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Backend runtime data
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/meetings.db
+
+# Node
+node_modules/
+frontend/dist/
+
+# Env
+.env
